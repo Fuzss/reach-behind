@@ -3,7 +3,7 @@ package fuzs.reachbehind.common.handler;
 import fuzs.puzzleslib.common.api.event.v1.core.EventResultHolder;
 import fuzs.reachbehind.common.ReachBehind;
 import fuzs.reachbehind.common.config.CommonConfig;
-import fuzs.reachbehind.common.init.ModRegistry;
+import fuzs.reachbehind.common.init.ModTags;
 import net.minecraft.advancements.triggers.CriteriaTriggers;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerPlayer;
@@ -59,12 +59,12 @@ public final class CommonMenuProviderInteraction extends AbstractMenuProviderInt
 
     @Override
     protected boolean isEntityPassingThroughClicks(Entity entity) {
-        return entity.is(ModRegistry.PASSES_CLICKS_THROUGH_ENTITY_TYPE_TAG);
+        return entity.is(ModTags.EntityTypes.PASSES_CLICKS_THROUGH_ENTITY_TYPE_TAG);
     }
 
     @Override
     protected boolean isBlockPassingThroughClicks(BlockState blockState) {
-        return blockState.is(ModRegistry.PASSES_CLICKS_THROUGH_BLOCK_TAG);
+        return blockState.is(ModTags.Blocks.PASSES_CLICKS_THROUGH_BLOCK_TAG);
     }
 
     /**

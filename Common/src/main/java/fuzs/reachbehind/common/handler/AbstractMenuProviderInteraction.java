@@ -2,7 +2,7 @@ package fuzs.reachbehind.common.handler;
 
 import fuzs.reachbehind.common.ReachBehind;
 import fuzs.reachbehind.common.config.CommonConfig;
-import fuzs.reachbehind.common.init.ModRegistry;
+import fuzs.reachbehind.common.init.ModTags;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.world.InteractionHand;
@@ -80,7 +80,7 @@ public abstract class AbstractMenuProviderInteraction {
             if (!this.requiresEmptyHand(level.isClientSide()) || itemInHand.isEmpty()) {
                 BlockPos neighborBlockPos = blockPos.relative(neighborDirection);
                 BlockState neighborBlockState = level.getBlockState(neighborBlockPos);
-                if (!neighborBlockState.is(ModRegistry.REQUIRES_DIRECT_CLICKS_BLOCK_TAG)
+                if (!neighborBlockState.is(ModTags.Blocks.REQUIRES_DIRECT_CLICKS_BLOCK_TAG)
                         && neighborBlockState.getMenuProvider(level, neighborBlockPos) != null) {
                     return this.useBlock(neighborBlockState,
                             level,

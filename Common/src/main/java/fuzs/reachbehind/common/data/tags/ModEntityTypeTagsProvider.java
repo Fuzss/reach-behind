@@ -3,7 +3,7 @@ package fuzs.reachbehind.common.data.tags;
 import fuzs.puzzleslib.common.api.data.v3.core.DataProviderContext;
 import fuzs.puzzleslib.common.api.data.v3.tags.AbstractTagAppender;
 import fuzs.puzzleslib.common.api.data.v3.tags.AbstractTagsProvider;
-import fuzs.reachbehind.common.init.ModRegistry;
+import fuzs.reachbehind.common.init.ModTags;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.entity.EntityType;
@@ -17,7 +17,7 @@ public class ModEntityTypeTagsProvider extends AbstractTagsProvider<EntityType<?
 
     @Override
     public void addTags(HolderLookup.Provider registries) {
-        addCommonEntities(this.tag(ModRegistry.PASSES_CLICKS_THROUGH_ENTITY_TYPE_TAG));
+        addCommonEntities(this.tag(ModTags.EntityTypes.PASSES_CLICKS_THROUGH_ENTITY_TYPE_TAG));
     }
 
     public static AbstractTagAppender<EntityType<?>> addCommonEntities(AbstractTagAppender<EntityType<?>> tagAppender) {
