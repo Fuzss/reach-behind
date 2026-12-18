@@ -1,0 +1,19 @@
+{
+  "reachbehind.configuration.option.reachbehind.client.toml.passes_block_clicks_through": "Passes Block Clicks Through",
+  "reachbehind.configuration.option.reachbehind.client.toml.passes_block_clicks_through.button": "Edit",
+  "reachbehind.configuration.option.reachbehind.client.toml.passes_block_clicks_through.tooltip": "§eThe hanging blocks that are permitted to pass clicks to the block they attach to.§r\n§6This option only takes effect when playing on a multiplayer server without this mod installed. In all other scenarios, configure the respective tag instead.§r\n§eDefault Value: [#minecraft:banners, #fastitemframes:item_frames, #minecraft:wall_signs]§r",
+  "reachbehind.configuration.option.reachbehind.client.toml.passes_entity_clicks_through": "Passes Entity Clicks Through",
+  "reachbehind.configuration.option.reachbehind.client.toml.passes_entity_clicks_through.button": "Edit",
+  "reachbehind.configuration.option.reachbehind.client.toml.passes_entity_clicks_through.tooltip": "§eThe hanging entities that are permitted to pass clicks to the block they attach to.§r\n§6This option only takes effect when playing on a multiplayer server without this mod installed. In all other scenarios, configure the respective tag instead.§r\n§eDefault Value: [minecraft:glow_item_frame, minecraft:item_frame, #fastitemframes:item_frames]§r",
+  "reachbehind.configuration.option.reachbehind.common.toml.requires_empty_hand": "Requires Empty Hand",
+  "reachbehind.configuration.option.reachbehind.common.toml.requires_empty_hand.button": "Edit",
+  "reachbehind.configuration.option.reachbehind.common.toml.requires_empty_hand.tooltip": "§eSupport passing clicks through attached blocks only when interacting with an empty hand.§r\n§6This generally allows the attached block to still be used, like applying dyes and ink to signs.§r\n§eDefault Value: true§r\n§6Requires Restart: World§r",
+  "reachbehind.configuration.pass_clicks_to_attached_block": "Pass Clicks To Attached Block",
+  "reachbehind.configuration.pass_clicks_to_attached_block.button": "Edit",
+  "reachbehind.configuration.pass_clicks_to_attached_block.tooltip": "§eAttempt interaction with the supporting block when clicking on an attached block before falling back to the originally clicked block itself.§r\n§6Allows for opening attached containers such as chests and crafting tables without clicking on them directly.§r",
+  "reachbehind.configuration.section.reachbehind.client.toml": "%s Client Settings",
+  "reachbehind.configuration.section.reachbehind.client.toml.title": "%s Client Configuration",
+  "reachbehind.configuration.section.reachbehind.common.toml": "%s Common Settings",
+  "reachbehind.configuration.section.reachbehind.common.toml.title": "%s Common Configuration",
+  "reachbehind.configuration.title": "%s Configuration"
+}
